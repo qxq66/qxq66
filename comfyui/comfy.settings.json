@@ -214,5 +214,23 @@
     "Comfy.Appearance.DisableAnimations": true,
     "Comfy.Sidebar.Style": "floating",
     "Comfy.UseNewMenu": "Top",
-    "Comfy.Workflow.WorkflowTabsPosition": "Sidebar"
+    "Comfy.Workflow.WorkflowTabsPosition": "Sidebar",
+    "Comfy.Workflow.DefaultGraph": "Empty",
+    "Comfy.Sidebar.Size": "normal",
+    "Comfy.Sidebar.Location": "right",
+    "Comfy.UI.TabBarLayout": "Default",
+    "Comfy.Keybinding.NewBindings": [
+        {
+            "commandId": "Workspace.ToggleFocusMode",
+            "combo": {
+                "key": "F",
+                "ctrl": false,
+                "alt": false,
+                "shift": true
+            }
+        }
+    ],
+    "Comfy.Keybinding.UnsetBindings": [],
+    "pysssss.ImageFeed.SaveNodeOnly": false,
+    "pysssss.ImageFeed.Location": "hidden"
 }
